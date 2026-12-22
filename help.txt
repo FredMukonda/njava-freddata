@@ -1,0 +1,7 @@
+    (FRED data, St. Louis Fed: package njava.freddata, needs internet the first time)
+    Table f = FRED.get("FEDFUNDS", "1980-01-01", "today", "", "q")     quarterly average (units: pc1, pca, log ...)
+    Table m = FRED.multi("ffr=FEDFUNDS gdp=GDPC1", "1980", "today", "", "q")   several series side by side
+    FredSeries d = FRED.series("UNRATE", "2000", "today")  d.title d.units d.dates d.data d.time()
+    FRED.plot(m, "ffr")  FRED.between(m, "1987", "2007")  FRED.complete(m)  FRED.writeCsv(m, "output/f.csv")
+    FRED.oecd("LRHUTTTT", "Q156S", 1, "2005", "")   one series for every OECD country
+    FRED.setKey("your key", true)  FRED.search("mortgage rate")  FRED.info("GDPC1")   (key: free, optional)

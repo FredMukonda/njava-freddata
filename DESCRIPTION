@@ -1,0 +1,10 @@
+Package: freddata
+Version: 1.0.0
+Title: FRED data (St. Louis Fed): series, several series side by side, OECD panels
+Description: The Java version of the Scilab fred toolbox: reads FRED series with frequency aggregation and units, searches the catalogue, and gets one series for every OECD country. An API key is optional.
+Author: NJava project
+NJava: >= 2.0.0
+Depends: 
+Suggests: bayes
+Main: njava.freddata.FRED
+URL: https://github.com/FredMukonda/njava-freddata
